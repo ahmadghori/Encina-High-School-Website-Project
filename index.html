@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Encina High School | Bulldogs</title>
+    <meta
+      name="description"
+      content="A professional Encina High School website concept with bell schedule, calendar, counseling, staff directory, athletics, news, events, district links, alumni archive, and photo gallery."
+    />
+    <link rel="preload" href="assets/photos/front-school.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://unpkg.com/lucide@latest"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Encina High School home">
+          <img src="assets/photos/bulldog-logo.png" alt="" />
+          <span>
+            <strong>Encina</strong>
+            <small>High School</small>
+          </span>
+        </a>
+
+        <button
+          class="icon-button menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          title="Menu"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+
+        <div class="nav-links" id="site-nav">
+          <a href="#bell-schedule">Schedule</a>
+          <a href="#calendar">Calendar</a>
+          <a href="#counseling">Counseling</a>
+          <a href="#staff-directory">Staff</a>
+          <a href="#athletics">Athletics</a>
+          <a href="#news">News</a>
+          <a href="#district-links">District Links</a>
+          <a href="#gallery">Photos</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/photos/front-school.jpg" alt="Front of Encina High School" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Home of the Bulldogs</p>
+          <h1 id="hero-title">Encina High School</h1>
+          <p class="hero-copy">
+            A complete, professional school website for students, families, staff, alumni, and visitors with schedules,
+            calendar, counseling, staff, athletics, news, photos, and direct San Juan district resources.
+          </p>
+
+          <div class="hero-actions" aria-label="Featured actions">
+            <a class="button button-primary" href="#bell-schedule">
+              <i data-lucide="clock"></i>
+              <span>View Bell Schedule</span>
+            </a>
+            <a class="button button-secondary" href="#staff-directory">
+              <i data-lucide="id-card"></i>
+              <span>Find Staff</span>
+            </a>
+            <a class="button button-secondary" href="#gallery">
+              <i data-lucide="images"></i>
+              <span>Open Photos</span>
+            </a>
+            <a class="button button-secondary" href="#district-links">
+              <i data-lucide="external-link"></i>
+              <span>District Links</span>
+            </a>
+          </div>
+
+          <form class="site-search" role="search" aria-label="Search this Encina website">
+            <label for="siteSearch">Search Encina</label>
+            <div>
+              <i data-lucide="search"></i>
+              <input id="siteSearch" type="search" placeholder="Search schedule, staff, counseling, athletics..." autocomplete="off" />
+              <button type="button" id="clearSearch" aria-label="Clear search" title="Clear search">
+                <i data-lucide="x"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section-shell quick-links" id="resources" aria-labelledby="resources-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">School Resources</p>
+          <h2 id="resources-title">Fast paths for families, students, staff, and alumni.</h2>
+          <p>Core Encina information is built into this page, with district resources linked where San Juan hosts the official service.</p>
+        </div>
+
+        <div class="link-grid">
+          <a class="quick-card" href="#bell-schedule" data-search-item="bell schedule regular thursday rally block minimum">
+            <i data-lucide="clock"></i>
+            <strong>Bell Schedule</strong>
+            <span>Regular, Thursday, Rally, Block, Minimum Day, and Reverse Minimum Day schedules.</span>
+          </a>
+          <a class="quick-card" href="#calendar" data-search-item="calendar events holidays first day school year">
+            <i data-lucide="calendar-days"></i>
+            <strong>Calendar</strong>
+            <span>Upcoming events, holidays, closures, and school-year calendar notes.</span>
+          </a>
+          <a class="quick-card" href="#counseling" data-search-item="counseling counselor college career deadlines">
+            <i data-lucide="hand-heart"></i>
+            <strong>Counseling</strong>
+            <span>Counselor contacts, college application dates, and student support information.</span>
+          </a>
+          <a class="quick-card" href="#staff-directory" data-search-item="staff directory teachers secretary principal counselor">
+            <i data-lucide="users"></i>
+            <strong>Staff Directory</strong>
+            <span>Searchable staff list with roles and key contacts.</span>
+          </a>
+          <a class="quick-card" href="#athletics" data-search-item="athletics sports tickets physical registration gpa">
+            <i data-lucide="trophy"></i>
+            <strong>Athletics</strong>
+            <span>Sports participation requirements, tickets, eligibility, and athletic director contact.</span>
+          </a>
+          <a class="quick-card" href="#news" data-search-item="news announcements events updates">
+            <i data-lucide="newspaper"></i>
+            <strong>News & Events</strong>
+            <span>School news, upcoming events, modernization updates, and Bulldog highlights.</span>
+          </a>
+          <a class="quick-card" href="#district-links" data-search-item="district enrollment students parents staff community parent portal san juan">
+            <i data-lucide="external-link"></i>
+            <strong>District Links</strong>
+            <span>Enrollment, parent portal, student resources, staff resources, community, and San Juan district pages.</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section-shell schedule-section" id="bell-schedule" aria-labelledby="schedule-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">Bell Schedule</p>
+          <h2 id="schedule-title">Daily schedules for Encina students.</h2>
+          <p>Switch schedules without leaving the page. Times are shown exactly as practical schedule tables.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Bell schedule types">
+          <button class="tab-button is-active" type="button" data-panel="regular" role="tab" aria-selected="true">Regular</button>
+          <button class="tab-button" type="button" data-panel="thursday" role="tab" aria-selected="false">Thursday</button>
+          <button class="tab-button" type="button" data-panel="rally" role="tab" aria-selected="false">Rally</button>
+          <button class="tab-button" type="button" data-panel="block" role="tab" aria-selected="false">Block</button>
+          <button class="tab-button" type="button" data-panel="minimum" role="tab" aria-selected="false">Minimum Day</button>
+          <button class="tab-button" type="button" data-panel="reverse" role="tab" aria-selected="false">Reverse Minimum</button>
+        </div>
+
+        <div class="schedule-panel is-active" id="regular" role="tabpanel" data-search-item="regular schedule every day except thursday">
+          <h3>Regular Schedule</h3>
+          <p>Regular schedule is used every day except Thursday.</p>
+          <table>
+            <thead><tr><th>Period</th><th>Start</th><th>End</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>7:34 a.m.</td><td>8:25 a.m.</td></tr>
+              <tr><td>1</td><td>8:30 a.m.</td><td>9:21 a.m.</td></tr>
+              <tr><td>2</td><td>9:26 a.m.</td><td>10:17 a.m.</td></tr>
+              <tr><td>3</td><td>10:22 a.m.</td><td>11:13 a.m.</td></tr>
+              <tr><td>4</td><td>11:18 a.m.</td><td>12:12 p.m.</td></tr>
+              <tr><td>Lunch</td><td>12:12 p.m.</td><td>12:42 p.m.</td></tr>
+              <tr><td>5</td><td>12:47 p.m.</td><td>1:38 p.m.</td></tr>
+              <tr><td>6</td><td>1:43 p.m.</td><td>2:34 p.m.</td></tr>
+              <tr><td>7</td><td>2:39 p.m.</td><td>3:30 p.m.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="schedule-panel" id="thursday" role="tabpanel" data-search-item="early release thursday schedule">
+          <h3>Thursday Schedule</h3>
+          <p>Early-release Thursday schedule, except finals days.</p>
+          <table>
+            <thead><tr><th>Period</th><th>Start</th><th>End</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>7:45 a.m.</td><td>8:25 a.m.</td></tr>
+              <tr><td>1</td><td>8:30 a.m.</td><td>9:12 a.m.</td></tr>
+              <tr><td>2</td><td>9:17 a.m.</td><td>9:59 a.m.</td></tr>
+              <tr><td>3</td><td>10:04 a.m.</td><td>10:46 a.m.</td></tr>
+              <tr><td>4</td><td>10:51 a.m.</td><td>11:33 a.m.</td></tr>
+              <tr><td>Lunch</td><td>11:33 a.m.</td><td>12:03 p.m.</td></tr>
+              <tr><td>5</td><td>12:08 p.m.</td><td>12:50 p.m.</td></tr>
+              <tr><td>6</td><td>12:55 p.m.</td><td>1:37 p.m.</td></tr>
+              <tr><td>7</td><td>1:42 p.m.</td><td>2:24 p.m.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="schedule-panel" id="rally" role="tabpanel" data-search-item="rally schedule september october december february march may">
+          <h3>Rally Schedule</h3>
+          <p>Rallies take place near the end of 4th period. Listed rally dates: Sept. 5, Oct. 17, Dec. 12, Feb. 13, Mar. 27, May 29.</p>
+          <table>
+            <thead><tr><th>Period</th><th>Start</th><th>End</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>7:45 a.m.</td><td>8:25 a.m.</td></tr>
+              <tr><td>1</td><td>8:30 a.m.</td><td>9:16 a.m.</td></tr>
+              <tr><td>2</td><td>9:21 a.m.</td><td>10:07 a.m.</td></tr>
+              <tr><td>3</td><td>10:12 a.m.</td><td>10:58 a.m.</td></tr>
+              <tr><td>4</td><td>11:03 a.m.</td><td>12:27 p.m.</td></tr>
+              <tr><td>Lunch</td><td>12:27 p.m.</td><td>12:57 p.m.</td></tr>
+              <tr><td>5</td><td>1:02 p.m.</td><td>1:48 p.m.</td></tr>
+              <tr><td>6</td><td>1:53 p.m.</td><td>2:39 p.m.</td></tr>
+              <tr><td>7</td><td>2:44 p.m.</td><td>3:30 p.m.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="schedule-panel" id="block" role="tabpanel" data-search-item="odd block even block december april june">
+          <h3>Block Schedule</h3>
+          <div class="two-column">
+            <div>
+              <h4>Odd Block</h4>
+              <p>Listed dates: Dec. 18, Apr. 8, Apr. 14, Jun. 8.</p>
+              <table>
+                <tbody>
+                  <tr><td>0</td><td>7:50 a.m.</td><td>8:25 a.m.</td></tr>
+                  <tr><td>1</td><td>8:30 a.m.</td><td>9:45 a.m.</td></tr>
+                  <tr><td>3</td><td>9:50 a.m.</td><td>11:05 a.m.</td></tr>
+                  <tr><td>5</td><td>11:10 a.m.</td><td>12:25 p.m.</td></tr>
+                  <tr><td>Lunch</td><td>12:25 p.m.</td><td>12:55 p.m.</td></tr>
+                  <tr><td>7</td><td>1:00 p.m.</td><td>2:15 p.m.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div>
+              <h4>Even Block</h4>
+              <p>Listed dates: Dec. 19, Apr. 8, Apr. 15, Jun. 9.</p>
+              <table>
+                <tbody>
+                  <tr><td>0</td><td>7:50 a.m.</td><td>8:25 a.m.</td></tr>
+                  <tr><td>2</td><td>8:30 a.m.</td><td>9:45 a.m.</td></tr>
+                  <tr><td>4</td><td>9:50 a.m.</td><td>11:10 a.m.</td></tr>
+                  <tr><td>Lunch</td><td>11:10 a.m.</td><td>11:40 a.m.</td></tr>
+                  <tr><td>6</td><td>11:45 a.m.</td><td>1:00 p.m.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="schedule-panel" id="minimum" role="tabpanel" data-search-item="minimum day schedule august january march april june">
+          <h3>Minimum Day Schedule</h3>
+          <p>Listed dates: Aug. 14, Aug. 15, Aug. 29, Jan. 6, Mar. 20, Apr. 30, Jun. 4.</p>
+          <table>
+            <thead><tr><th>Period</th><th>Start</th><th>End</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>7:55 a.m.</td><td>8:25 a.m.</td></tr>
+              <tr><td>1</td><td>8:30 a.m.</td><td>9:00 a.m.</td></tr>
+              <tr><td>2</td><td>9:05 a.m.</td><td>9:35 a.m.</td></tr>
+              <tr><td>3</td><td>9:40 a.m.</td><td>10:10 a.m.</td></tr>
+              <tr><td>4</td><td>10:15 a.m.</td><td>10:45 a.m.</td></tr>
+              <tr><td>5</td><td>10:50 a.m.</td><td>11:20 a.m.</td></tr>
+              <tr><td>Lunch</td><td>11:20 a.m.</td><td>11:50 a.m.</td></tr>
+              <tr><td>6</td><td>11:55 a.m.</td><td>12:25 p.m.</td></tr>
+              <tr><td>7</td><td>12:30 p.m.</td><td>1:00 p.m.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="schedule-panel" id="reverse" role="tabpanel" data-search-item="reverse minimum day schedule">
+          <h3>Reverse Minimum Day Schedule</h3>
+          <table>
+            <thead><tr><th>Period</th><th>Start</th><th>End</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>11:30 a.m.</td><td>11:55 a.m.</td></tr>
+              <tr><td>2</td><td>12:00 p.m.</td><td>12:25 p.m.</td></tr>
+              <tr><td>Lunch</td><td>12:25 p.m.</td><td>12:55 p.m.</td></tr>
+              <tr><td>3</td><td>1:00 p.m.</td><td>1:25 p.m.</td></tr>
+              <tr><td>4</td><td>1:30 p.m.</td><td>2:00 p.m.</td></tr>
+              <tr><td>5</td><td>2:05 p.m.</td><td>2:30 p.m.</td></tr>
+              <tr><td>6</td><td>2:35 p.m.</td><td>3:00 p.m.</td></tr>
+              <tr><td>7</td><td>3:05 p.m.</td><td>3:30 p.m.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section-shell" id="calendar" aria-labelledby="calendar-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">Calendar</p>
+          <h2 id="calendar-title">Scrollable school calendar.</h2>
+          <p>Scroll month by month to see events, first and last days of school, holidays, breaks, and days school is closed.</p>
+        </div>
+        <div class="calendar-tools" data-search-item="calendar controls today previous next school year">
+          <button class="icon-text-button" type="button" id="calendarPrev">
+            <i data-lucide="chevron-up"></i>
+            <span>Previous Month</span>
+          </button>
+          <button class="icon-text-button is-strong" type="button" id="calendarToday">
+            <i data-lucide="calendar-check"></i>
+            <span>Today</span>
+          </button>
+          <button class="icon-text-button" type="button" id="calendarNext">
+            <i data-lucide="chevron-down"></i>
+            <span>Next Month</span>
+          </button>
+        </div>
+        <div class="calendar-layout">
+          <div class="calendar-scroll" id="schoolCalendar" aria-label="Scrollable school calendar" tabindex="0"></div>
+          <aside class="calendar-sidebar" aria-label="Calendar details">
+            <div class="legend-card">
+              <h3>Legend</h3>
+              <div><span class="legend-dot event"></span> School event</div>
+              <div><span class="legend-dot closed"></span> School closed</div>
+              <div><span class="legend-dot break"></span> Break / recess</div>
+              <div><span class="legend-dot first-last"></span> First / last day</div>
+            </div>
+            <div class="calendar-event-list" data-search-item="calendar event list holidays closures first day last day">
+              <h3>Events in view</h3>
+              <div id="calendarEventList"></div>
+            </div>
+            <a
+              class="resource-link"
+              href="https://encina.sanjuan.edu/fs/resource-manager/view/046b1dff-7298-41db-bd27-90c27a81c373"
+              target="_blank"
+              rel="noopener"
+              data-search-item="download 2026 27 school year calendar"
+            >
+              <i data-lucide="download"></i>
+              <span>Download 2026-27 calendar</span>
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-shell" id="counseling" aria-labelledby="counseling-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">Counseling</p>
+          <h2 id="counseling-title">Student support and college readiness.</h2>
+          <p>Find the right counselor by student last name, plus college and career support contacts.</p>
+        </div>
+        <div class="counselor-grid">
+          <article data-search-item="azadeh khazaei counselor a g 916 971 5881">
+            <h3>Azadeh Khazaei</h3>
+            <p>Counselor, A-G</p>
+            <a href="tel:9169715881">(916) 971-5881</a>
+            <a href="mailto:azadeh.khazaei@sanjuan.edu">azadeh.khazaei@sanjuan.edu</a>
+          </article>
+          <article data-search-item="eli millan counselor h m 916 971 5899">
+            <h3>Eli Millan</h3>
+            <p>Counselor, H-M</p>
+            <a href="tel:9169715899">(916) 971-5899</a>
+            <a href="mailto:eliseo.millan@sanjuan.edu">eliseo.millan@sanjuan.edu</a>
+          </article>
+          <article data-search-item="sara kawale counselor n s 916 971 5800">
+            <h3>Sara Kawale</h3>
+            <p>Counselor, N-S</p>
+            <a href="tel:9169715800">(916) 971-5800</a>
+            <a href="mailto:sara.kawale@sanjuan.edu">sara.kawale@sanjuan.edu</a>
+          </article>
+          <article data-search-item="dorothy flake counselor t z 916 971 5807">
+            <h3>Dorothy Flake</h3>
+            <p>Counselor, T-Z</p>
+            <a href="tel:9169715807">(916) 971-5807</a>
+            <a href="mailto:dorothy.flake@sanjuan.edu">dorothy.flake@sanjuan.edu</a>
+          </article>
+          <article data-search-item="carmen bohannon counseling secretary 916 971 7547">
+            <h3>Carmen Bohannon</h3>
+            <p>Counseling Secretary</p>
+            <a href="tel:9169717547">(916) 971-7547</a>
+            <a href="mailto:carmen.bohannon@sanjuan.edu">carmen.bohannon@sanjuan.edu</a>
+          </article>
+          <article data-search-item="veronica ramirez college career center technician 916 971 5835">
+            <h3>Veronica Ramirez</h3>
+            <p>College & Career Center Technician</p>
+            <a href="tel:9169715835">(916) 971-5835</a>
+            <a href="mailto:veronica.ramirez@sanjuan.edu">veronica.ramirez@sanjuan.edu</a>
+          </article>
+        </div>
+        <div class="deadline-card" data-search-item="college application deadlines csu uc sat act december">
+          <h3>College application reminders</h3>
+          <ul>
+            <li>CSU application window: Oct. 1 - Nov. 30.</li>
+            <li>UC application window: Nov. 1 - Nov. 30.</li>
+            <li>Juniors applying during senior year should take the SAT and/or ACT by December.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section-shell" id="staff-directory" aria-labelledby="staff-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">Staff Directory</p>
+          <h2 id="staff-title">Search Encina staff.</h2>
+          <p>The directory is built into this website. Type a name or role to filter the list.</p>
+        </div>
+        <div class="directory-tools">
+          <label for="staffSearch">Search staff directory</label>
+          <input id="staffSearch" type="search" placeholder="Search name or role..." autocomplete="off" />
+          <span id="staffCount">Showing staff</span>
+        </div>
+        <div class="staff-grid" id="staffGrid"></div>
+      </section>
+
+      <section class="section-shell" id="athletics" aria-labelledby="athletics-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">Athletics</p>
+          <h2 id="athletics-title">Bulldog athletics information.</h2>
+          <p>Tickets, registration requirements, eligibility, and contact information are all included here.</p>
+        </div>
+        <div class="athletics-layout">
+          <img src="assets/photos/football.jpg" alt="Encina football players in a team huddle" />
+          <div>
+            <div class="price-row" data-search-item="tickets adults seniors students">
+              <span>Adults $7</span>
+              <span>Seniors $5</span>
+              <span>Students $3</span>
+            </div>
+            <h3>Interested in participating?</h3>
+            <ol data-search-item="sports physical registration student id health insurance sportsnet">
+              <li>Get a sports physical and have the sports physical form completed.</li>
+              <li>Register for athletics with student ID, student name, health insurance provider, and policy ID.</li>
+              <li>Create an account, log in, follow the steps, and submit the student profile for review.</li>
+            </ol>
+            <div class="notice-card" data-search-item="athletic director rudy garcia rodolfo garcia academic eligibility gpa">
+              <i data-lucide="shield-check"></i>
+              <div>
+                <h3>Eligibility and contact</h3>
+                <p>Students need a 2.0 GPA with no more than 1 F. Athletic Director: Rudy Garcia, rodolfo.garcia@sanjuan.edu.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell" id="news" aria-labelledby="news-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">News & Events</p>
+          <h2 id="news-title">Latest Encina updates.</h2>
+          <p>News and events are presented directly on the site so visitors can read without being redirected.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card" data-search-item="ojehi benito oserogho 2026 spirit of san juan honoree">
+            <img src="assets/photos/students-community.png" alt="Encina students with a community partner" />
+            <span>Student Feature</span>
+            <h3>Ojehi Benito-Oserogho, 2026 Spirit of San Juan Honoree</h3>
+            <p>Encina celebrates student leadership and recognition through the Spirit of San Juan honors.</p>
+          </article>
+          <article class="news-card" data-search-item="one encina many voices says culturally relevant learning">
+            <img src="assets/photos/says-students.jpg" alt="Encina students working together in class" />
+            <span>Learning</span>
+            <h3>One Encina, Many Voices</h3>
+            <p>Encina's partnership with Sacramento Area Youth Speaks supports culturally relevant learning and student voice.</p>
+          </article>
+          <article class="news-card" data-search-item="construction pathway campus upgrades administration science building">
+            <img src="assets/photos/construction-tour.jpg" alt="Students touring campus construction" />
+            <span>Modernization</span>
+            <h3>Construction pathway observes campus upgrades</h3>
+            <p>Students toured the new administration framing and observed progress on the future science building foundation.</p>
+          </article>
+          <article class="news-card" data-search-item="year round sports football basketball soccer track bulldogs">
+            <img src="assets/photos/track.jpg" alt="Encina girls track athletes" />
+            <span>Athletics</span>
+            <h3>Year-round sports opportunities</h3>
+            <p>Encina offers sports across seasons including football, basketball, soccer, track, and more.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell" id="alumni" aria-labelledby="alumni-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">Alumni & Archives</p>
+          <h2 id="alumni-title">Encina memories, yearbooks, and class history.</h2>
+          <p>The alumni purpose is kept inside this design with archive summaries, class pages, yearbooks, photos, and reunion notes.</p>
+        </div>
+        <div class="archive-grid">
+          <article data-search-item="yearbooks archive classes photos newspapers videos">
+            <i data-lucide="book-open-check"></i>
+            <h3>Yearbooks</h3>
+            <p>Encina yearbooks have been preserved as part of a long-running alumni yearbook project.</p>
+          </article>
+          <article data-search-item="archives encina update alumni newsletter reunions">
+            <i data-lucide="archive"></i>
+            <h3>Archives</h3>
+            <p>Alumni updates, photos, newspapers, videos, and reunion notes help preserve school history.</p>
+          </article>
+          <article data-search-item="class pages reunion information alumni connection">
+            <i data-lucide="party-popper"></i>
+            <h3>Class Pages & Reunions</h3>
+            <p>Class-year pages can hold reunion announcements, memories, and alumni contact information.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell district-section" id="district-links" aria-labelledby="district-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">San Juan & Encina Links</p>
+          <h2 id="district-title">Official portals and district resources.</h2>
+          <p>These links open official San Juan or Encina pages for enrollment, portals, district resources, volunteering, social media, and feedback.</p>
+        </div>
+
+        <div class="district-layout">
+          <div>
+            <h3>San Juan district resources</h3>
+            <div class="resource-grid">
+              <a class="resource-card" href="https://www.sanjuan.edu/students" target="_blank" rel="noopener" data-search-item="students san juan resources">
+                <i data-lucide="graduation-cap"></i>
+                <strong>Students</strong>
+                <span>Student tools and district resources.</span>
+              </a>
+              <a class="resource-card" href="https://www.sanjuan.edu/parents" target="_blank" rel="noopener" data-search-item="parents san juan family resources">
+                <i data-lucide="users-round"></i>
+                <strong>Parents</strong>
+                <span>Family resources and district information.</span>
+              </a>
+              <a class="resource-card" href="https://sis.sanjuan.edu/parentportal" target="_blank" rel="noopener" data-search-item="parent portal q portal sis login">
+                <i data-lucide="log-in"></i>
+                <strong>Parent Portal</strong>
+                <span>Open the official Q Parent Portal.</span>
+              </a>
+              <a class="resource-card" href="https://www.sanjuan.edu/staff" target="_blank" rel="noopener" data-search-item="staff san juan district resources">
+                <i data-lucide="briefcase-business"></i>
+                <strong>Staff</strong>
+                <span>District staff resources.</span>
+              </a>
+              <a class="resource-card" href="https://www.sanjuan.edu/community" target="_blank" rel="noopener" data-search-item="community san juan district">
+                <i data-lucide="handshake"></i>
+                <strong>Community</strong>
+                <span>Community programs and district connections.</span>
+              </a>
+              <a class="resource-card" href="https://www.sanjuan.edu/enrollment" target="_blank" rel="noopener" data-search-item="enrollment register new student transfer open enrollment">
+                <i data-lucide="clipboard-list"></i>
+                <strong>Enrollment</strong>
+                <span>Enrollment, registration, and transfer information.</span>
+              </a>
+              <a class="resource-card" href="https://www.sanjuan.edu/our-district" target="_blank" rel="noopener" data-search-item="our district san juan">
+                <i data-lucide="building-2"></i>
+                <strong>Our District</strong>
+                <span>District leadership, departments, priorities, and planning.</span>
+              </a>
+              <a class="resource-card" href="https://www.sanjuan.edu/academics" target="_blank" rel="noopener" data-search-item="academics curriculum college career">
+                <i data-lucide="book-open"></i>
+                <strong>Academics</strong>
+                <span>Curriculum, academic programs, and college/career readiness.</span>
+              </a>
+              <a class="resource-card" href="https://www.sanjuan.edu/resources" target="_blank" rel="noopener" data-search-item="resources meals boundaries safety student parent">
+                <i data-lucide="folder-open"></i>
+                <strong>Resources</strong>
+                <span>District resources for families and students.</span>
+              </a>
+              <a class="resource-card" href="https://www.sanjuan.edu/employment" target="_blank" rel="noopener" data-search-item="employment jobs careers san juan">
+                <i data-lucide="badge-check"></i>
+                <strong>Employment</strong>
+                <span>Jobs and employment opportunities.</span>
+              </a>
+              <a class="resource-card" href="https://www.sanjuan.edu/connect" target="_blank" rel="noopener" data-search-item="connect district communication">
+                <i data-lucide="messages-square"></i>
+                <strong>Connect</strong>
+                <span>District communication and connection tools.</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="encina-connect-card">
+            <h3>Encina connect</h3>
+            <div class="stacked-links">
+              <a href="https://encina.sanjuan.edu/connect/get-involved" target="_blank" rel="noopener" data-search-item="get involved encina">Get Involved</a>
+              <a href="https://encina.sanjuan.edu/connect/social-media" target="_blank" rel="noopener" data-search-item="social media encina">Social Media</a>
+              <a href="https://www.sanjuan.edu/connect/volunteer" target="_blank" rel="noopener" data-search-item="volunteer san juan encina">Volunteer</a>
+              <a href="https://www.sanjuan.edu/need-help-list" target="_blank" rel="noopener" data-search-item="submit a concern">Submit a Concern</a>
+              <a href="https://www.sanjuan.edu/connect/communication-tools/website-feedback" target="_blank" rel="noopener" data-search-item="website feedback">Website Feedback</a>
+            </div>
+
+            <div class="social-buttons" aria-label="Encina social media">
+              <a href="https://www.facebook.com/EncinaHS/" target="_blank" rel="noopener">
+                <i data-lucide="message-circle"></i>
+                <span>Facebook</span>
+              </a>
+              <a href="https://www.instagram.com/encinahighbulldogs/" target="_blank" rel="noopener">
+                <i data-lucide="camera"></i>
+                <span>Instagram</span>
+              </a>
+            </div>
+
+            <div class="policy-box" data-search-item="social media commenting policy positive constructive comments inappropriate language private confidential illegal acts board policy education code block ban users">
+              <h4>Social Media Commenting Policy</h4>
+              <p>
+                Encina welcomes positive and constructive comments. Comments may be shared with appropriate staff to address concerns and respond in a timely manner.
+                Comments that target students, staff, or community members; use vulgar or inappropriate language; share private or confidential information; suggest illegal acts;
+                or violate Board Policy, Education Code, or other laws are not allowed. Users who violate the policy may be blocked or banned.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-shell gallery-section" id="gallery" aria-labelledby="gallery-title" data-search-block>
+        <div class="section-heading">
+          <p class="eyebrow">Photo Gallery</p>
+          <h2 id="gallery-title">Click a photo to open details.</h2>
+          <p>Photos and renderings now open in an on-page detail tab with context and a close button.</p>
+        </div>
+        <div class="gallery-toolbar" role="tablist" aria-label="Photo categories">
+          <button class="filter-button is-active" type="button" data-filter="all" role="tab" aria-selected="true">
+            <i data-lucide="layout-grid"></i>
+            <span>All</span>
+          </button>
+          <button class="filter-button" type="button" data-filter="campus" role="tab" aria-selected="false">
+            <i data-lucide="school"></i>
+            <span>Campus</span>
+          </button>
+          <button class="filter-button" type="button" data-filter="students" role="tab" aria-selected="false">
+            <i data-lucide="users"></i>
+            <span>Students</span>
+          </button>
+          <button class="filter-button" type="button" data-filter="construction" role="tab" aria-selected="false">
+            <i data-lucide="hard-hat"></i>
+            <span>Construction</span>
+          </button>
+          <button class="filter-button" type="button" data-filter="renderings" role="tab" aria-selected="false">
+            <i data-lucide="drafting-compass"></i>
+            <span>Renderings</span>
+          </button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="section-shell contact-section" id="contact" aria-labelledby="contact-title" data-search-block>
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Encina High School</h2>
+            <p>1400 Bell St, Sacramento, CA 95825</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-primary" href="tel:9169717538">
+              <i data-lucide="phone"></i>
+              <span>(916) 971-7538</span>
+            </a>
+            <a class="button button-secondary dark" href="tel:9169717555">
+              <i data-lucide="printer"></i>
+              <span>Fax: (916) 971-7555</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="footer-brand" href="#top">
+          <img src="assets/photos/bulldog-logo.png" alt="" />
+          <span>Encina High School</span>
+        </a>
+        <p>Self-contained concept site using public Encina High School information.</p>
+      </div>
+      <div class="footer-links" aria-label="Footer links">
+        <a href="#bell-schedule">Bell Schedule</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#counseling">Counseling</a>
+        <a href="#staff-directory">Staff</a>
+        <a href="#athletics">Athletics</a>
+        <a href="#district-links">District Links</a>
+        <a href="#gallery">Photos</a>
+      </div>
+    </footer>
+
+    <div class="search-toast" id="searchToast" aria-live="polite" hidden></div>
+
+    <div class="modal" id="photoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel">
+        <button class="modal-close" type="button" aria-label="Close photo details" data-close-modal>
+          <i data-lucide="x"></i>
+        </button>
+        <img id="modalImage" alt="" />
+        <div class="modal-copy">
+          <p class="eyebrow" id="modalCategory">Photo</p>
+          <h2 id="modalTitle">Photo title</h2>
+          <p id="modalDescription">Photo description.</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
